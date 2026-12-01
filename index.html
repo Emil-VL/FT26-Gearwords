@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Vidar Ljung | Fordons-Wordle &amp; Truck Wordle</title>
+  <title>Vidar Ljung | GEARWORDS — Vehicle &amp; Truck Vocabulary Puzzle</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -167,7 +167,7 @@
           <div>
             <div class="flex items-center gap-2">
               <h1 id="app-title" class="font-industrial text-base sm:text-xl font-bold tracking-wider text-[#0b3b1e] uppercase leading-none">
-                TRUCK &amp; AUTO WORDLE
+                GEARWORDS
               </h1>
               <!-- Truck Silhouette Icon -->
               <svg class="w-5 h-5 sm:w-6 sm:h-6 text-[#0b3b1e] shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -175,7 +175,7 @@
               </svg>
             </div>
             <p id="app-subtitle" class="text-[11px] sm:text-xs text-[#2d6a4f] font-semibold tracking-wide mt-1">
-              Fordonsprogrammet • 5-Letter Puzzle
+              Vehicle &amp; Truck Vocabulary Puzzle
             </p>
           </div>
         </div>
@@ -259,7 +259,7 @@
       <div id="absent-report" class="hidden mt-2 pt-2 border-t border-[#0b3b1e]/15 text-xs text-rose-700 font-mono font-semibold"></div>
     </div>
 
-    <!-- 6x5 Wordle Board Grid -->
+    <!-- 6x5 Guess Board Grid -->
     <div id="board-container" class="flex items-center justify-center my-auto py-1">
       <div id="game-board" class="grid grid-rows-6 gap-1.5 sm:gap-2">
         <!-- Rows and tiles generated dynamically via JS -->
@@ -399,8 +399,8 @@
      */
     const UI_TEXT = {
       en: {
-        title: "TRUCK & AUTO WORDLE",
-        subtitle: "Vehicle Tech Edition • 5-Letter Puzzle",
+        title: "GEARWORDS",
+        subtitle: "Vehicle & Truck Vocabulary Puzzle",
         hintBtn: "Hint",
         helpBtn: "Help",
         solved: "Solved:",
@@ -448,8 +448,8 @@
         `
       },
       sv: {
-        title: "FORDONS-WORDLE",
-        subtitle: "Fordonsteknik • 5-bokstavspussel",
+        title: "GEARWORDS",
+        subtitle: "Fordons- & Lastbilsordpussel",
         hintBtn: "Ledtråd",
         helpBtn: "Hjälp",
         solved: "Lösta:",
@@ -819,7 +819,7 @@
       const guess = gridState[currentRow].join("");
       const target = targetEntry.word;
 
-      // Two-pass Wordle evaluation (handles duplicate letters accurately)
+      // Two-pass letter evaluation (handles duplicate letters accurately)
       const resultStatuses = Array(COLS).fill("absent");
       const targetChars = target.split("");
       const guessChars = guess.split("");
